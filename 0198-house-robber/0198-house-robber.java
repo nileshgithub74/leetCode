@@ -1,17 +1,28 @@
 class Solution {
-    public int rob(int[] arr) {
-        int n=arr.length;
-        if(n == 0) return 0;
-        if(n == 1) return arr[0];
+    static int[] dp;
 
-       
-        int[] dp = new int[n];
-        dp[0] = arr[0];
-        dp[1] = Math.max(arr[0], arr[1]);
-        for(int i=2; i<n; i++){
-            dp[i] = Math.max(dp[i-1], arr[i] + dp[i-2]);
+    public int solve(int[] arr, int n) {
+
+        if (n <= 0) {
+            return 0;
         }
-   return dp[n-1];
-        
+
+        if (dp[n - 1] != -1) {
+            return dp[n - 1];
+        }
+
+        int rob = arr[n - 1] + solve(arr, n - 2);
+        int notrob = solve(arr, n - 1);
+
+        return dp[n - 1] = Math.max(rob, notrob);
+
+    }
+
+    public int rob(int[] nums) {
+        int n = nums.length;
+        dp = new int[n + 1];
+        Arrays.fill(dp, -1);
+        return solve(nums, n);
+
     }
 }
