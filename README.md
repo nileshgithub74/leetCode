@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0035-search-insert-position](https://github.com/nileshgithub74/leetCode/tree/main/0035-search-insert-position/) | Easy |
 | [0053-maximum-subarray](https://github.com/nileshgithub74/leetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/nileshgithub74/leetCode/tree/main/0055-jump-game/) | Medium |
+| [0056-merge-intervals](https://github.com/nileshgithub74/leetCode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/nileshgithub74/leetCode/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/nileshgithub74/leetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/nileshgithub74/leetCode/tree/main/0075-sort-colors/) | Medium |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/nileshgithub74/leetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/nileshgithub74/leetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nileshgithub74/leetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/nileshgithub74/leetCode/tree/main/0169-majority-element/) | Easy |
@@ -708,4 +710,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0181-employees-earning-more-than-their-managers](https://github.com/nileshgithub74/leetCode/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/nileshgithub74/leetCode/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/nileshgithub74/leetCode/tree/master/0183-customers-who-never-order) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/nileshgithub74/leetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
