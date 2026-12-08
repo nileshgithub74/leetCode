@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0120-triangle](https://github.com/nileshgithub74/leetCode/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/nileshgithub74/leetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0130-surrounded-regions](https://github.com/nileshgithub74/leetCode/tree/master/0130-surrounded-regions) |
+| [0137-single-number-ii](https://github.com/nileshgithub74/leetCode/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/nileshgithub74/leetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/nileshgithub74/leetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/nileshgithub74/leetCode/tree/main/0162-find-peak-element/) | Medium |
@@ -669,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/nileshgithub74/leetCode/tree/master/0137-single-number-ii) |
 | [0287-find-the-duplicate-number](https://github.com/nileshgithub74/leetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Bracket Sequences
 |  |
