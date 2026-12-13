@@ -1,19 +1,20 @@
 class Solution {
-    public int maxProduct(int[] nums) {
-        int n = nums.length;
-        int suffix =1;
-        int prefix =1;
-        int max =Integer.MIN_VALUE;
+    public int maxProduct(int[] arr) {
+        int n =  arr.length;
+          int maxproduct = Integer.MIN_VALUE;
 
-        for(int i =0; i< nums.length;i++){
-            if(suffix ==0)suffix =1;
-            if(prefix ==0)prefix = 1;
-
-            prefix  = prefix * nums[i];
-            suffix = suffix * nums[n-i-1];
-            max =Math.max(max, Math.max(prefix, suffix));
+        for(int i=0; i < n; i++){
+            int product =1;
+            for(int j =i; j < n; j++){
+                product *= arr[j];
+               
+            maxproduct = Math.max(maxproduct, product);
+            }
         }
-
-        return max;
+        return maxproduct;
     }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
