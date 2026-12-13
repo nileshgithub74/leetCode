@@ -1,18 +1,24 @@
 class Solution {
-    public List<List<Integer>> generate(int numRows) {
-        int num = numRows;
-      List<List<Integer>> result = new ArrayList<>();
-        for (int n = 0; n < num; n++) {
-            ArrayList<Integer> list = new ArrayList<>();
-            long res =1;
+    public List<List<Integer>> generate(int num) {
+        List<List<Integer>> result  = new ArrayList<>();
 
-            for(int c =0; c <= n; c++){
-               list.add((int) res);
-                res =res* (n-c)/(c+1);
+        for(int i=0; i< num; i++){
+            ArrayList<Integer> list = new ArrayList<>();
+
+            for(int j =0; j <= i; j++){
+                if(j==0 || j == i){
+                    list.add(1);
+                }else{
+                    list.add(result.get(i-1).get(j) + result.get(i-1).get(j-1));
+                }
             }
             result.add(list);
+
         }
         return result;
-
     }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
