@@ -1,26 +1,34 @@
 class Solution {
+    public void reverse(int[][] grid, int i, int j){
+        int n = grid[0].length;
+        while(i < j){
+
+            int r1 = i/n;
+            int c1 = i%n;
+
+            int r2 = j/n;
+            int c2 = j%n;
+            
+            int temp = grid[r1][c1];
+            grid[r1][c1] = grid[r2][c2];
+            grid[r2][c2] = temp;
+            i++;
+            j--;
+
+        }
+
+    }
     public List<List<Integer>> shiftGrid(int[][] grid, int k) {
         List<List<Integer>> result = new ArrayList<>();
         int m = grid.length;
         int n = grid[0].length;
 
-        while (k-- > 0) {
-        int[][] arr = new int[m][n];
-            for (int i = 0; i < m; i++) {
-                for (int j = 0; j < n; j++) {
-                     if (i == m - 1 && j == n - 1) {
-                        arr[0][0] = grid[i][j];
-                    }
+        int total =  m *n;
+        k = k % total;
 
-                    else if (j == n - 1) {
-                        arr[i+1][0] = grid[i][j];
-                    }  else {
-                        arr[i][j + 1] = grid[i][j];
-                    }
-                }
-            }
-            grid = arr;
-        }
+        reverse(grid, 0, total-1);
+        reverse(grid,k, total-1);
+        reverse(grid, 0, k-1);
 
         for (int i = 0; i < m; i++) {
             List<Integer> row = new ArrayList<>();
@@ -33,3 +41,7 @@ class Solution {
 
     }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
