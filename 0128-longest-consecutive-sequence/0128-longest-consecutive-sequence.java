@@ -1,28 +1,34 @@
 class Solution {
-    public int longestConsecutive(int[] nums) {
-        int n = nums.length;
+    public int longestConsecutive(int[] arr) {
+        int n = arr.length;
+        HashSet<Integer> set = new HashSet<>();
 
-        int longest =0;
-
-         HashSet<Integer> set =new HashSet<>();
-         for(int x : nums){
+        for(int x :arr){
             set.add(x);
-         }
+        }
+        int maxCount =0;
 
-         for(int num : set){
-            if(!set.contains( num-1)){
-                int curr = num;
-                int count = 1;
+        for(int x :set){
+            if(!set.contains(x-1)){
+                int nums =x;
+                int count =1;
 
-                while(set.contains(curr + 1)){
-                    curr++;
+                while(set.contains(nums+1 )){
                     count++;
+                    nums++;
                 }
-                longest = Math.max(count, longest);
-
+                maxCount = Math.max(maxCount, count);
             }
-         }
-         return longest;
-        
+
+        }
+
+      
+     
+        return maxCount;
+
     }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
