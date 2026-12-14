@@ -1,17 +1,17 @@
 class Solution {
-    public int removeDuplicates(int[] nums) {
-        Set<Integer> set = new LinkedHashSet<>();
-
-        for(int x  : nums){
-            if(!set.contains(x)){
-                set.add(x);
-            }
+    public int removeDuplicates(int[] arr) {
+        int index =1;
+        int n =arr.length;
+       
+       for(int i=1; i< n; i++){
+        if(arr[i] != arr[i-1]){
+            arr[index++] = arr[i];
         }
-        int i =0;
-        for(int num: set){
-            nums[i++] = num;
-        }
-        
-        return set.size();
+       }
+        return index;
     }
 }
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
