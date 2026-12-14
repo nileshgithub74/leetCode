@@ -12,13 +12,14 @@ class Solution {
 
         for (int i = 0; i < n; i++) {
             if (nums[i] != 0) {
-                nums[index++] = nums[i];
+               int temp = nums[i];
+               nums[i] = nums[index];
+               nums[index] = temp;
+               index++;
 
             }
         }
-        for(int i=index; i< n; i++){
-            nums[i] =0;
-        }
+        
 
     }
 }
